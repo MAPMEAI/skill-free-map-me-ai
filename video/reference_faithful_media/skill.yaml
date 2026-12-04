@@ -1,0 +1,22 @@
+name: reference_faithful_media
+title: Reference-faithful media iteration
+description: Iterate generated images and video against a named reference photo by applying each correction fully before other changes and stating generation limits up front.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:a2f461ee-64bb-4458-9dc3-77277dabada7
+  - message:5554f9fe-b0b3-4898-950a-71422c791d42
+  - message:09f26bf3-954a-45b1-9932-8eaab1a5d8a8
+  - message:e6c9be78-874f-46a1-8d32-2f96899f7813
+  measurement:
+    proxy_metric_id: prompt_misread_rate
+    success_criterion: In the 30 days after install, no media generation acts on a header alone when the body describes another medium, and no bare go-ahead is anchored to an older thread instead of the most recent delivery.
+    window_days: 30
+  needs_review: false
+  rationale: 'Two distinct misreads on 2026-11-30 share one mechanism: acting on part of the request instead of the whole current request. The L411 request headed Create one image with Reply with the image only had a 25 second video script in the body, and the assistant made images first until the user corrected it. A bare Ok lam di was then anchored to the older A32EP thread instead of the most recent L411 delivery, costing another correction. The managed reference_faithful_media skill has no rule for header versus body conflicts or for anchoring a bare go-ahead, so adding one focused section addresses both without duplicating its existing identity, limits and verification rules.'
+  review_after: 2026-12-31T02:17:06.333364+00:00
+  reviewed_at: 2026-12-01T02:17:06.333364+00:00
+  run_id: sirun_1677fcae4e93465bb283b13736994165
