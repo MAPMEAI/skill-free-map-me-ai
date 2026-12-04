@@ -1,0 +1,83 @@
+{
+  "title": "Tên phim",
+  "theme": "history",
+  "voice": {
+    "name": "vi-VN-NamMinhNeural",
+    "rate": "-4%",
+    "pitch": "-2Hz"
+  },
+  "music": {
+    "progression": "am-f-c-g"
+  },
+  "captionMap": {
+    "một chín bốn lăm": "1945"
+  },
+  "outroHold": 5,
+  "map": {
+    "start": [
+      15,
+      30,
+      1.05
+    ],
+    "timeline": {
+      "from": 1939,
+      "to": 1945
+    },
+    "legend": [
+      {
+        "label": "Phe A",
+        "color": "axis"
+      },
+      {
+        "label": "Phe B",
+        "color": "allies"
+      },
+      {
+        "label": "Trung lập",
+        "color": "land"
+      }
+    ],
+    "initial": {
+      "axis": [
+        "Germany"
+      ],
+      "allies": [
+        "France",
+        "United Kingdom"
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "mood": "tense",
+      "voiceText": "Một con số gây sốc mở đầu phim."
+    },
+    {
+      "id": "title",
+      "mood": "epic",
+      "voiceText": "Đây là câu giới thiệu chủ đề.",
+      "minDuration": 5.5
+    },
+    {
+      "id": "chuong1",
+      "mood": "epic",
+      "voiceText": "",
+      "minDuration": 3.2
+    },
+    {
+      "id": "ban-do",
+      "map": true,
+      "legend": true,
+      "year": 1939.7,
+      "date": "01.09.1939",
+      "mood": "tense",
+      "voiceText": "Một diễn biến trên bản đồ."
+    },
+    {
+      "id": "outro",
+      "mood": "calm",
+      "voiceText": "Nếu thấy video hữu ích, hãy bấm thích và đăng ký kênh."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+**/voice/
+examples/*/assets/
+*.log
+.DS_Store
+images/_*.raw

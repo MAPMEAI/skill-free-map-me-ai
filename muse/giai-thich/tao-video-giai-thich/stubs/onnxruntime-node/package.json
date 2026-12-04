@@ -1,0 +1,7 @@
+{
+  "name": "onnxruntime-node",
+  "version": "1.30.0",
+  "description": "Bản rỗng thay onnxruntime-node (≈290 MB) để skill nhẹ hơn. Chỉ các lệnh transcribe / remove-background của hyperframes cần gói thật; skill này không dùng.",
+  "main": "index.js",
+  "private": true
+}
